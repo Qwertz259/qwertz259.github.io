@@ -1,0 +1,97 @@
+{
+	"languageName": "Polski",
+	"translatedLanguageName": "Polish",
+	"flag": "🇵🇱",
+	"author": "Mattx, 6eamed",
+
+	"stringKeys": {
+		"kGeneric_CollabVM": "CollabVM",
+		"kGeneric_Yes": "Tak",
+		"kGeneric_No": "Nie",
+		"kGeneric_Ok": "OK",
+		"kGeneric_Cancel": "Anuluj",
+		"kGeneric_Send": "Wyślij",
+		"kGeneric_Understood": "Zrozumiałem(am)",
+		"kGeneric_Username": "Nazwa Użytkownika",
+		"kGeneric_Password": "Hasło",
+		"kGeneric_Login": "Zaloguj Sie",
+		"kGeneric_Register": "Załóż Konto",
+		"kGeneric_EMail": "E-Mail",
+		"kGeneric_DateOfBirth": "Data Urodzenia",
+		"kGeneric_VerificationCode": "Kod Weryfikacyjny",
+		"kGeneric_Verify": "Zweryfikuj",
+		"kGeneric_Update": "Zaktualizuj",
+		"kGeneric_Logout": "Wyloguj",
+
+		"kWelcomeModal_Header": "Witamy na CollabVM.",
+
+		"kSiteButtons_Home": "Strona domowa",
+		"kSiteButtons_FAQ": "FAQ",
+		"kSiteButtons_Rules": "Regulamin",
+		"kSiteButtons_DarkMode": "Tryb Ciemny",
+		"kSiteButtons_LightMode": "Tryb Jasny",
+		"kSiteButtons_Languages": "Języki",
+
+		"kVM_UsersOnlineText": "Użytkownicy online:",
+
+		"kVM_TurnTimeTimer": "Kolejka wygasa za {0} sekund.",
+		"kVM_WaitingTurnTimer": "Czekanie na kolejkę za {0} sekund.",
+		"kVM_VoteCooldownTimer": "Prosimy zaczekać {0} sekund przed rozpoczęciem następnego głosowania.",
+
+		"kVM_VoteForResetTitle": "Czy chcesz zresetować wirtualną maszynę?",
+		"kVM_VoteTimer": "Głosowanie kończy się za {0} sekund.",
+
+		"kVMButtons_TakeTurn": "Weź kolej",
+		"kVMButtons_EndTurn": "Zakończ kolej",
+		"kVMButtons_ChangeUsername": "Zmień nazwę użytkownika",
+		"kVMButtons_Keyboard": "Klawiatura",
+		"KVMButtons_CtrlAltDel": "Ctrl+Alt+Del",
+
+		"kVMButtons_VoteForReset": "Zagłosuj o reset",
+		"kVMButtons_Screenshot": "Zrzut ekranu",
+
+		"kQEMUMonitor": "Monitor QEMU",
+		"kAdminVMButtons_PassVote": "Przekaż Głosowanie",
+		"kAdminVMButtons_CancelVote": "Anuluj Głosowanie",
+
+		"kAdminVMButtons_Restore": "Przywróć",
+		"kAdminVMButtons_Reboot": "Uruchom Ponownie",
+		"kAdminVMButtons_ClearTurnQueue": "Usuń Kolejkę",
+		"kAdminVMButtons_BypassTurn": "Omiń Kolejkę",
+		"kAdminVMButtons_IndefiniteTurn": "Nieograniczona Kolej",
+
+		"kAdminVMButtons_Ban": "Zbanuj",
+		"kAdminVMButtons_Kick": "Wyrzuć",
+		"kAdminVMButtons_TempMute": "Tymczasowe Wyciszenie",
+		"kAdminVMButtons_IndefMute": "Nieokreślone Wyciszenie",
+		"kAdminVMButtons_Unmute": "Wyłącz Wyciszenie",
+		"kAdminVMButtons_GetIP": "Pokaż IP",
+
+		"kVMPrompts_AdminChangeUsernamePrompt": "Wprowadź nową nazwę użytkownika dla {0}:",
+		"kVMPrompts_AdminRestoreVMPrompt": "Czy na pewno chcesz przywrócić tą wirtualną maszyne?",
+		"kVMPrompts_EnterNewUsernamePrompt": "Wpisz nową nazwę użytkownika",
+
+		"kError_UnexpectedDisconnection": "Zostałeś(aś) odłączony od serwera.",
+		"kError_UsernameTaken": "Nazwa użytkownika jest już w użyciu",
+		"kError_UsernameInvalid": "Nazwy użytkownika mogą zawierać tylko cyfry, litery, spacje, myślniki, podkreślniki, kropki, i muszą mieć od 3 do 20 znaków.",
+		"kError_UsernameBlacklisted": "Nazwa użytkownika jest zakazana.",
+		"kError_IncorrectPassword": "Złe hasło",
+
+		"kAccountModal_Verify": "Zweryfikuj E-Mail",
+		"kAccountModal_AccountSettings": "Ustawienia Konta",
+		"kAccountModal_ResetPassword": "Zresetuj Hasło",
+
+		"kAccountModal_NewPassword": "Nowe Hasło",
+		"kAccountModal_ConfirmNewPassword": "Potwierdź Nowe Hasło",
+		"kAccountModal_CurrentPassword": "Aktualne Hasło",
+		"kAccountModal_ConfirmPassword": "Potwierdź Hasło",
+
+		"kMissingCaptcha": "Proszę wypełnić captchę.",
+		"kPasswordsMustMatch": "Hasła muszą być takie same.",
+		"kAccountModal_VerifyText": "Wysłaliśmy E-Maila na adres {0}. Aby zweryfikować twoje konto wprowadź 8-cyfrowy kod z poniższej wiadomości E-Mail.",
+		"kAccountModal_VerifyPasswordResetText": "Wysłaliśmy E-Maila na adres {0}. Aby zresetować twoje hasło wprowadź 8-cyfrowy kod z poniższej wiadomości E-Mail.",
+		"kAccountModal_PasswordResetSuccess": "Twoje hasło zostało zmienione. Możesz teraz zalogować się przy użyciu nowego hasła.",
+
+		"kNotLoggedIn": "Nie zalogowany(a)"
+	}
+}

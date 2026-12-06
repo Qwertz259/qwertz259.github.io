@@ -1,0 +1,97 @@
+{
+	"languageName": "Deutsch",
+	"translatedLanguageName": "German",
+	"flag": "🇩🇪",
+	"author": "julias.zone, nephacks",
+
+	"stringKeys": {
+		"kGeneric_CollabVM": "CollabVM",
+		"kGeneric_Yes": "Ja",
+		"kGeneric_No": "Nein",
+		"kGeneric_Ok": "OK",
+		"kGeneric_Cancel": "Abbrechen",
+		"kGeneric_Send": "Senden",
+		"kGeneric_Understood": "Verstanden",
+		"kGeneric_Username": "Benutzername",
+		"kGeneric_Password": "Passwort",
+		"kGeneric_Login": "Einloggen",
+		"kGeneric_Register": "Registrieren",
+		"kGeneric_EMail": "E-Mail",
+		"kGeneric_DateOfBirth": "Geburtsdatum",
+		"kGeneric_VerificationCode": "Verifizierungscode",
+		"kGeneric_Verify": "Überprüfen",
+		"kGeneric_Update": "Aktualisieren",
+		"kGeneric_Logout": "Abmelden",
+
+		"kWelcomeModal_Header": "Willkommen zu CollabVM",
+
+		"kSiteButtons_Home": "Hauptseite",
+		"kSiteButtons_FAQ": "FAQ",
+		"kSiteButtons_Rules": "Regeln",
+		"kSiteButtons_DarkMode": "Dunkelmodus",
+		"kSiteButtons_LightMode": "Heller Modus",
+		"kSiteButtons_Languages": "Sprachen",
+
+		"kVM_UsersOnlineText": "Nutzer online:",
+
+		"kVM_TurnTimeTimer": "Ihre Zeit läuft in {0} Sekunden aus.",
+		"kVM_WaitingTurnTimer": "In der Reihe warten für {0} Sekunden.",
+		"kVM_VoteCooldownTimer": "Bitte warten Sie {0} Sekunden bevor Sie noch eine Abstimmung starten.",
+
+		"kVM_VoteForResetTitle": "Möchten Sie die VM zurücksetzen?",
+		"kVM_VoteTimer": "Abstimmung endet in {0} Sekunden",
+
+		"kVMButtons_TakeTurn": "In Reihe stellen.",
+		"kVMButtons_EndTurn": "Aus der Reihe kommen",
+		"kVMButtons_ChangeUsername": "Nutzername ändern",
+		"kVMButtons_Keyboard": "Tastatur",
+		"KVMButtons_CtrlAltDel": "Strg+Alt+Entf",
+
+		"kVMButtons_VoteForReset": "Für Zurücksetzung abstimmen",
+		"kVMButtons_Screenshot": "Screenshot",
+
+		"kQEMUMonitor": "QEMU-Konsole",
+		"kAdminVMButtons_PassVote": "Abstimmung abschließen",
+		"kAdminVMButtons_CancelVote": "Abstimmung abbrechen",
+
+		"kAdminVMButtons_Restore": "Wiederherstellen",
+		"kAdminVMButtons_Reboot": "Neustarten",
+		"kAdminVMButtons_ClearTurnQueue": "Warteschlange leeren",
+		"kAdminVMButtons_BypassTurn": "Reihe überspringen",
+		"kAdminVMButtons_IndefiniteTurn": "Unbegrenzter Zeit",
+
+		"kAdminVMButtons_Ban": "Sperren",
+		"kAdminVMButtons_Kick": "Kick",
+		"kAdminVMButtons_TempMute": "Temporäre Stummschaltung",
+		"kAdminVMButtons_IndefMute": "Dauerhafte Stummschaltung",
+		"kAdminVMButtons_Unmute": "Entstummen",
+		"kAdminVMButtons_GetIP": "IP-Adresse abrufen",
+
+		"kVMPrompts_AdminChangeUsernamePrompt": "Geben Sie einen neuen Benutzernamen für {0} ein:",
+		"kVMPrompts_AdminRestoreVMPrompt": "Sind Sie sicher, dass Sie die virtuelle Maschine wiederherstellen möchten?",
+		"kVMPrompts_EnterNewUsernamePrompt": "Geben Sie Ihren neuen Nutzername ein.",
+
+		"kError_UnexpectedDisconnection": "Sie wurden vom Server getrennt.",
+		"kError_UsernameTaken": "Dieser Benutzername ist bereits vergeben.",
+		"kError_UsernameInvalid": "Benutzernamen dürfen nur Zahlen, Buchstaben, Leerzeichen, Bindestriche, Unterstriche und Punkte enthalten und müssen zwischen 3 und 20 Zeichen lang sein.",
+		"kError_UsernameBlacklisted": "Dieser Benutzername ist verboten.",
+		"kError_IncorrectPassword": "Falsches Passwort.",
+
+		"kAccountModal_Verify": "E-Mail Adresse verifizieren",
+		"kAccountModal_AccountSettings": "Kontoeinstellungen",
+		"kAccountModal_ResetPassword": "Passwort zurücksetzen",
+
+		"kAccountModal_NewPassword": "Neues Passwort",
+		"kAccountModal_ConfirmNewPassword": "Neues Passwort bestätigen",
+		"kAccountModal_CurrentPassword": "Aktuelles Passwort",
+		"kAccountModal_ConfirmPassword": "Passwort bestätigen",
+
+		"kMissingCaptcha": "Bitte füllen Sie das Captcha aus.",
+		"kPasswordsMustMatch": "Die Passwörter müssen übereinstimmen.",
+		"kAccountModal_VerifyText": "Wir haben eine E-Mail an {0} verschickt. Um Ihr Konto zu verifizieren, geben Sie bitte den 8-stelligen Code aus der E-Mail unten ein.",
+		"kAccountModal_VerifyPasswordResetText": "Wir haben eine E-Mail an {0} verschickt. Um Ihr Passwort zurückzusetzen, geben Sie bitte den 8-stelligen Code aus der E-Mail unten ein.",
+		"kAccountModal_PasswordResetSuccess": "Ihr Passwort wurde erfolgreich geändert. Sie können sich jetzt mit Ihrem neuen Passwort anmelden.",
+
+		"kNotLoggedIn": "Nicht angemeldet"
+	}
+}

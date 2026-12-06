@@ -1,0 +1,97 @@
+{
+	"languageName": "Magyar",
+	"translatedLanguageName": "Hungarian",
+	"flag": "🇭🇺",
+	"author": "Computernewb Team",
+
+	"stringKeys": {
+		"kGeneric_CollabVM": "CollabVM",
+		"kGeneric_Yes": "Igen",
+		"kGeneric_No": "Nem",
+		"kGeneric_Ok": "OK",
+		"kGeneric_Cancel": "Mégse",
+		"kGeneric_Send": "Küldés",
+		"kGeneric_Understood": "Rendben",
+		"kGeneric_Username": "Felhasználónév",
+		"kGeneric_Password": "Jelszó",
+		"kGeneric_Login": "Bejelentkezés",
+		"kGeneric_Register": "Regisztráció",
+		"kGeneric_EMail": "E-Mail",
+		"kGeneric_DateOfBirth": "Születési dátum",
+		"kGeneric_VerificationCode": "Ellenőrző kód",
+		"kGeneric_Verify": "Ellenőrzés",
+		"kGeneric_Update": "Frissítés",
+		"kGeneric_Logout": "Kijelentkezés",
+
+		"kWelcomeModal_Header": "Üdvözlünk a CollabVM-en!",
+
+		"kSiteButtons_Home": "Főoldal",
+		"kSiteButtons_FAQ": "GYIK",
+		"kSiteButtons_Rules": "Szabályok",
+		"kSiteButtons_DarkMode": "Sötét mód",
+		"kSiteButtons_LightMode": "Világos mód",
+		"kSiteButtons_Languages": "Nyelv",
+
+		"kVM_UsersOnlineText": "Online felhasználók:",
+
+		"kVM_TurnTimeTimer": "{0} másodpercig van irányításod.",
+		"kVM_WaitingTurnTimer": "{0} másodperc múlva lesz irányításod.",
+		"kVM_VoteCooldownTimer": "Kérlek várj {0} másodpercet egy másik szavazás indítása előtt.",
+
+		"kVM_VoteForResetTitle": "Alaphelyzetbe szeretnéd állítani a virtuális gépet?",
+		"kVM_VoteTimer": "A szavazásnak vége lesz {0} másodperc múlva.",
+
+		"kVMButtons_TakeTurn": "Sorban állás",
+		"kVMButtons_EndTurn": "Sor elhagyása",
+		"kVMButtons_ChangeUsername": "Felhasználónév módosítása",
+		"kVMButtons_Keyboard": "Billentyűzet",
+		"KVMButtons_CtrlAltDel": "Ctrl+Alt+Del",
+
+		"kVMButtons_VoteForReset": "Szavazás az alaphelyzetbe állításért",
+		"kVMButtons_Screenshot": "Képernyőkép",
+
+		"kQEMUMonitor": "QEMU Konzol",
+		"kAdminVMButtons_PassVote": "Szavazás kényzerítése",
+		"kAdminVMButtons_CancelVote": "Szavazás megszakítása",
+
+		"kAdminVMButtons_Restore": "Alaphelyzetbe állítás",
+		"kAdminVMButtons_Reboot": "Újraindítás",
+		"kAdminVMButtons_ClearTurnQueue": "Sor kiürítése",
+		"kAdminVMButtons_BypassTurn": "Sor elejére kerülés",
+		"kAdminVMButtons_IndefiniteTurn": "Végtelen ideig irányítás",
+
+		"kAdminVMButtons_Ban": "Kitiltás",
+		"kAdminVMButtons_Kick": "Kirúgás",
+		"kAdminVMButtons_TempMute": "Ideiglenes Némítás",
+		"kAdminVMButtons_IndefMute": "Némítás örökké",
+		"kAdminVMButtons_Unmute": "Némítás feloldása",
+		"kAdminVMButtons_GetIP": "IP-cím lekérése",
+
+		"kVMPrompts_AdminChangeUsernamePrompt": "Adj új felhasználónevet {0}-nak:",
+		"kVMPrompts_AdminRestoreVMPrompt": "Biztos, hogy alaphelyzetbe szeretnéd állítani a virtuális gépet?",
+		"kVMPrompts_EnterNewUsernamePrompt": "Adj meg egy új felhasználónevet, vagy hagyd üresen ha azt akarod, hogy a rendszer generáljon egyet:",
+
+		"kError_UnexpectedDisconnection": "Kapcsolat megszakadt a szerverrel.",
+		"kError_UsernameTaken": "Ez a felhasználónév már foglalt.",
+		"kError_UsernameInvalid": "A felhasználónévnek 3 és 20 karakter között kell lennie, és csak számokat, betűket, kötőjeleket, aláhúzásokat és pontokat tartalmazhat.",
+		"kError_UsernameBlacklisted": "A megadott felhasználónév tiltólistán van.",
+		"kError_IncorrectPassword": "Helytelen jelszó.",
+
+		"kAccountModal_Verify": "E-Mail visszaigazolása",
+		"kAccountModal_AccountSettings": "Fiókbeállítások",
+		"kAccountModal_ResetPassword": "Jelszó visszaállítása",
+
+		"kAccountModal_NewPassword": "Új Jelszó",
+		"kAccountModal_ConfirmNewPassword": "Új Jelszó megerősítése",
+		"kAccountModal_CurrentPassword": "Jelenlegi Jelszó",
+		"kAccountModal_ConfirmPassword": "Jelszó megerősítése",
+
+		"kMissingCaptcha": "Kérlek oldd meg a CAPTCHA-t.",
+		"kPasswordsMustMatch": "A jelszavaknak egyezniük kell.",
+		"kAccountModal_VerifyText": "Küldtünk egy E-Mailt a(z) {0}-ra. Kérlek írd be az E-Mailben található 8 jegyű kódot az alábbi mezőbe.",
+		"kAccountModal_VerifyPasswordResetText": "Küldtünk egy E-Mailt a(z) {0}-ra. Kérlek írd be az E-Mailben található 8 jegyű kódot az alábbi mezőbe a jelszavad visszaállításához.",
+		"kAccountModal_PasswordResetSuccess": "A jelszavad sikeresen meg lett változtatva. Mostantól bejelentkezhetsz az új jelszavaddal.",
+
+		"kNotLoggedIn": "Nem vagy bejelentkezve."
+	}
+}

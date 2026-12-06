@@ -1,0 +1,97 @@
+{
+	"languageName": "Română (RO)",
+	"translatedLanguageName": "Romanian (RO)",
+	"flag": "🇷🇴",
+	"author": "n0vac, mvoolt",
+
+	"stringKeys": {
+		"kGeneric_CollabVM": "CollabVM",
+		"kGeneric_Yes": "Da",
+		"kGeneric_No": "Nu",
+		"kGeneric_Ok": "OK",
+		"kGeneric_Cancel": "Anulează",
+		"kGeneric_Send": "Trimite",
+		"kGeneric_Understood": "Ințeles",
+		"kGeneric_Username": "Numele de utilizator",
+		"kGeneric_Password": "Parolă",
+		"kGeneric_Login": "Contectază-te",
+		"kGeneric_Register": "Înregistrează-te",
+		"kGeneric_EMail": "E-Mail",
+		"kGeneric_DateOfBirth": "Data de naștere",
+		"kGeneric_VerificationCode": "Codul de verificare",
+		"kGeneric_Verify": "Verifica",
+		"kGeneric_Update": "Actualizează",
+		"kGeneric_Logout": "Deconectare",
+
+		"kWelcomeModal_Header": "Bun venit la CollabVM",
+
+		"kSiteButtons_Home": "Acasă",
+		"kSiteButtons_FAQ": "FAQ",
+		"kSiteButtons_Rules": "Reguli",
+		"kSiteButtons_DarkMode": "Modul întunecat",
+		"kSiteButtons_LightMode": "Modul luminos",
+		"kSiteButtons_Languages": "Limbi",
+
+		"kVM_UsersOnlineText": "Utilizatori online:",
+
+		"kVM_TurnTimeTimer": "Rândul expiră în {0} secunde.",
+		"kVM_WaitingTurnTimer": "Așteptând rândul în {0} secunde.",
+		"kVM_VoteCooldownTimer": "Vă rugăm să așteptați {0} secunde înainte de a începe o altă votare.",
+
+		"kVM_VoteForResetTitle": "Vrei să resetezi mașina virtuală?",
+		"kVM_VoteTimer": "Votul se încheie în {0} secunde",
+
+		"kVMButtons_TakeTurn": "Ia rândul",
+		"kVMButtons_EndTurn": "Încheie rândul tău",
+		"kVMButtons_ChangeUsername": "Schimbă numele de utilizator",
+		"kVMButtons_Keyboard": "Tastatură",
+		"KVMButtons_CtrlAltDel": "Ctrl+Alt+Del",
+
+		"kVMButtons_VoteForReset": "Votează pentru resetare",
+		"kVMButtons_Screenshot": "Captură de ecran",
+
+		"kQEMUMonitor": "Monitor QEMU",
+		"kAdminVMButtons_PassVote": "Aprobă votul",
+		"kAdminVMButtons_CancelVote": "Anulează votul",
+
+		"kAdminVMButtons_Restore": "Restaurează",
+		"kAdminVMButtons_Reboot": "Repornire",
+		"kAdminVMButtons_ClearTurnQueue": "Șterge coada de rânduri",
+		"kAdminVMButtons_BypassTurn": "Ocolire rând",
+		"kAdminVMButtons_IndefiniteTurn": "Rând indefinit",
+
+		"kAdminVMButtons_Ban": "Interzice",
+		"kAdminVMButtons_Kick": "Elimină",
+		"kAdminVMButtons_TempMute": "Mut temporar",
+		"kAdminVMButtons_IndefMute": "Mut indefinit",
+		"kAdminVMButtons_Unmute": "Revocă mutul",
+		"kAdminVMButtons_GetIP": "Obține IP-ul",
+
+		"kVMPrompts_AdminChangeUsernamePrompt": "Introduceți noul nume de utilizator pentru {0}:",
+		"kVMPrompts_AdminRestoreVMPrompt": "Sunteți sigur că doriți să resetați mașina virtuală?",
+		"kVMPrompts_EnterNewUsernamePrompt": "Introduceți un nou nume de utilizator sau lăsați câmpul gol pentru a primi un nume de utilizator de oaspete",
+
+		"kError_UnexpectedDisconnection": "Ați fost deconectat de la server.",
+		"kError_UsernameTaken": "Acel nume de utilizator este deja luat.",
+		"kError_UsernameInvalid": "Numele de utilizator pot conține doar numere, litere, spații, cratime, sublinieri și puncte, și trebuie să aibă între 3 și 20 de caractere.",
+		"kError_UsernameBlacklisted": "Acel nume de utilizator a fost adăugat în lista neagră.",
+		"kError_IncorrectPassword": "Parolă incorectă.",
+
+		"kAccountModal_Verify": "Verifică E-mailul",
+		"kAccountModal_AccountSettings": "Setări cont",
+		"kAccountModal_ResetPassword": "Resetare parolă",
+
+		"kAccountModal_NewPassword": "Parolă nouă",
+		"kAccountModal_ConfirmNewPassword": "Confirmă parola nouă",
+		"kAccountModal_CurrentPassword": "Parola curentă",
+		"kAccountModal_ConfirmPassword": "Confirmă parola",
+
+		"kMissingCaptcha": "Vă rugăm să completați captcha-ul.",
+		"kPasswordsMustMatch": "Parolele trebuie să fie identice.",
+		"kAccountModal_VerifyText": "Am trimis un E-mail către {0}. Pentru a vă verifica contul, vă rugăm să introduceți codul de 8 cifre din E-mail-ul de mai jos.",
+		"kAccountModal_VerifyPasswordResetText": "Am trimis un E-mail către {0}. Pentru a vă reseta parola, vă rugăm să introduceți codul de 8 cifre din E-mail-ul de mai jos.",
+		"kAccountModal_PasswordResetSuccess": "Parola dvs. a fost schimbată cu succes. Acum vă puteți autentifica cu noua parolă.",
+
+		"kNotLoggedIn": "Nu sunteți autentificat"
+	}
+}

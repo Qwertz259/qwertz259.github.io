@@ -1,0 +1,97 @@
+{
+	"languageName": "简体中文（中国）",
+	"translatedLanguageName": "Simplified Chinese (China)",
+	"flag": "🇨🇳",
+	"author": "Starmoe(辉夜星瞳)",
+
+	"stringKeys": {
+		"kGeneric_CollabVM": "CollabVM",
+		"kGeneric_Yes": "是",
+		"kGeneric_No": "否",
+		"kGeneric_Ok": "好的",
+		"kGeneric_Cancel": "取消",
+		"kGeneric_Send": "发送",
+		"kGeneric_Understood": "我已知晓",
+		"kGeneric_Username": "用户名",
+		"kGeneric_Password": "密码",
+		"kGeneric_Login": "登录",
+		"kGeneric_Register": "注册",
+		"kGeneric_EMail": "电子邮件",
+		"kGeneric_DateOfBirth": "出生日期",
+		"kGeneric_VerificationCode": "验证码",
+		"kGeneric_Verify": "验证",
+		"kGeneric_Update": "更新",
+		"kGeneric_Logout": "登出",
+
+		"kWelcomeModal_Header": "欢迎来到 CollabVM",
+
+		"kSiteButtons_Home": "主页",
+		"kSiteButtons_FAQ": "疑难解答",
+		"kSiteButtons_Rules": "规则",
+		"kSiteButtons_DarkMode": "深色模式",
+		"kSiteButtons_LightMode": "浅色模式",
+		"kSiteButtons_Languages": "语言",
+
+		"kVM_UsersOnlineText": "在线的用户：",
+
+		"kVM_TurnTimeTimer": "操作轮次将在 {0} 秒后失效。",
+		"kVM_WaitingTurnTimer": "正在等待操作，还有 {0} 秒",
+		"kVM_VoteCooldownTimer": "请等待 {0} 秒后再开始投票。",
+
+		"kVM_VoteForResetTitle": "您想重置虚拟机吗？",
+		"kVM_VoteTimer": "投票在 {0} 秒后结束",
+
+		"kVMButtons_TakeTurn": "开始轮次",
+		"kVMButtons_EndTurn": "结束轮次",
+		"kVMButtons_ChangeUsername": "更改用户名",
+		"kVMButtons_Keyboard": "键盘",
+		"KVMButtons_CtrlAltDel": "发送 Ctrl+Alt+Del",
+
+		"kVMButtons_VoteForReset": "投票重置",
+		"kVMButtons_Screenshot": "截图",
+
+		"kQEMUMonitor": "QEMU 监视器",
+		"kAdminVMButtons_PassVote": "投票通过",
+		"kAdminVMButtons_CancelVote": "投票取消",
+
+		"kAdminVMButtons_Restore": "恢复",
+		"kAdminVMButtons_Reboot": "重启",
+		"kAdminVMButtons_ClearTurnQueue": "清楚操作请求",
+		"kAdminVMButtons_BypassTurn": "分流操作轮次",
+		"kAdminVMButtons_IndefiniteTurn": "无限操作轮次",
+
+		"kAdminVMButtons_Ban": "被封禁",
+		"kAdminVMButtons_Kick": "被踢出",
+		"kAdminVMButtons_TempMute": "临时静音",
+		"kAdminVMButtons_IndefMute": "永久静音",
+		"kAdminVMButtons_Unmute": "取消静音",
+		"kAdminVMButtons_GetIP": "取得 IP",
+
+		"kVMPrompts_AdminChangeUsernamePrompt": "请为 {0} 输入新的名称：",
+		"kVMPrompts_AdminRestoreVMPrompt": "您确定要恢复虚拟机吗？",
+		"kVMPrompts_EnterNewUsernamePrompt": "输入新的用户名，或留空以分配一个访客用户名",
+
+		"kError_UnexpectedDisconnection": "您已与服务器断开连接。",
+		"kError_UsernameTaken": "该用户名已被注册",
+		"kError_UsernameInvalid": "用户名只能包含数字、字母、空格、破折号、下划线和点，字符数必须在 3 到 20 之间。",
+		"kError_UsernameBlacklisted": "该用户名已被列入黑名单。",
+		"kError_IncorrectPassword": "不正确的密码。",
+
+		"kAccountModal_Verify": "验证电子邮件",
+		"kAccountModal_AccountSettings": "账户设置",
+		"kAccountModal_ResetPassword": "重置密码",
+
+		"kAccountModal_NewPassword": "新的密码",
+		"kAccountModal_ConfirmNewPassword": "确认新的密码",
+		"kAccountModal_CurrentPassword": "当前密码",
+		"kAccountModal_ConfirmPassword": "确认密码",
+
+		"kMissingCaptcha": "请通过人机验证。",
+		"kPasswordsMustMatch": "密码必须匹配。",
+		"kAccountModal_VerifyText": "我们已向 {0} 发送了电子邮件。要验证您的帐户，请输入下面电子邮件中的 8 位代码。",
+		"kAccountModal_VerifyPasswordResetText": "我们已向 {0} 发送了电子邮件。要重置密码，请输入下面电子邮件中的 8 位数字代码。",
+		"kAccountModal_PasswordResetSuccess": "您的密码已成功更改。您现在可以使用新密码登录。",
+
+		"kNotLoggedIn": "未登录"
+	}
+}

@@ -1,0 +1,100 @@
+{
+	"languageName": "Українська",
+	"translatedLanguageName": "Ukrainian",
+	"flag": "🇺🇦",
+	"author": "rostyc",
+
+	"stringKeys": {
+		"kGeneric_CollabVM": "CollabVM",
+		"kGeneric_Yes": "Так",
+		"kGeneric_No": "Ні",
+		"kGeneric_Ok": "Гаразд",
+		"kGeneric_Cancel": "Скасувати",
+		"kGeneric_Send": "Надіслати",
+		"kGeneric_Understood": "Зрозуміло",
+		"kGeneric_Username": "Імʼя користувача",
+		"kGeneric_Password": "Пароль",
+		"kGeneric_Login": "Увійти",
+		"kGeneric_Register": "Зареєструватися",
+		"kGeneric_EMail": "Електронна пошта",
+		"kGeneric_DateOfBirth": "Дата народження",
+		"kGeneric_VerificationCode": "Код підтвердження",
+		"kGeneric_Verify": "Підтвердити",
+		"kGeneric_Update": "Оновити",
+		"kGeneric_Logout": "Вийти із системи",
+
+		"kWelcomeModal_Header": "Ласкаво просимо до CollabVM!",
+
+		"kSiteButtons_Home": "Головна",
+		"kSiteButtons_FAQ": "ЧаПи",
+		"kSiteButtons_Rules": "Правила",
+		"kSiteButtons_DarkMode": "Темна тема",
+		"kSiteButtons_LightMode": "Світла тема",
+		"kSiteButtons_Languages": "Мова",
+
+		"kVM_UsersOnlineText": "Зараз у мережі:",
+
+		"kVM_TurnTimeTimer": "Ваш хід завершується через {0} секунд",
+		"kVM_WaitingTurnTimer": "Черга дійде до вас за {0} секунд",
+		"kVM_VoteCooldownTimer": "Будь ласка, зачекайте {0} секунд, перш ніж почати нове голосування.",
+
+		"kVM_VoteForResetTitle": "Ви бажаєте скинути цю віртуальну машину?",
+		"kVM_VoteTimer": "Голосування завершується через {0} секунд",
+
+		"kVMButtons_TakeTurn": "Стати в чергу",
+		"kVMButtons_EndTurn": "Покинути чергу",
+		"kVMButtons_ChangeUsername": "Змінити імʼя користувача",
+		"kVMButtons_Keyboard": "Клавіатура",
+		"KVMButtons_CtrlAltDel": "Ctrl+Alt+Delete",
+
+		"kVMButtons_VoteForReset": "Проголосувати за скидання",
+		"kVMButtons_Screenshot": "Знімок екрана",
+
+		"kQEMUMonitor": "Монітор QEMU",
+		"kAdminVMButtons_PassVote": "Підтримати голосування",
+		"kAdminVMButtons_CancelVote": "Скасувати голосування",
+
+		"kAdminVMButtons_Restore": "Відновити",
+		"kAdminVMButtons_Reboot": "Перезапустити",
+		"kAdminVMButtons_ClearTurnQueue": "Очистити чергу",
+		"kAdminVMButtons_BypassTurn": "Обійти хід",
+		"kAdminVMButtons_IndefiniteTurn": "Необмежений хід",
+		"kAdminVMButtons_GhostTurnOn": "Увімк. хід-невидимку",
+		"kAdminVMButtons_GhostTurnOff": "Вимк. хід-невидимку",
+
+		"kAdminVMButtons_Ban": "Заблокувати",
+		"kAdminVMButtons_Kick": "Вигнати",
+		"kAdminVMButtons_TempMute": "Тимчасово приглушити",
+		"kAdminVMButtons_IndefMute": "Заглушити назавжди",
+		"kAdminVMButtons_Unmute": "Зняти обмеження",
+		"kAdminVMButtons_GetIP": "Отримати IP-адресу",
+
+		"kVMPrompts_AdminChangeUsernamePrompt": "Введіть нове імʼя користувача для {0}:",
+		"kVMPrompts_AdminRestoreVMPrompt": "Ви впевнені, що хочете відновити цю віртуальну машину?",
+		"kVMPrompts_EnterNewUsernamePrompt": "Введіть нове імʼя користувача, або залиште це поле порожнім для призначення гостьового імені",
+
+		"kError_UnexpectedDisconnection": "Вас було відʼєднано від сервера.",
+		"kError_UsernameTaken": "Це імʼя користувача вже зайняте",
+		"kError_UsernameInvalid": "Імена користувачів можуть містити тільки цифри, латинські літери, пробіли, тире, знаки підкреслення, а також крапки. Мінімальна довжина - 3 символи, максимальна - 20.",
+		"kError_UsernameBlacklisted": "Це імʼя користувача внесено у чорний список.",
+		"kError_IncorrectPassword": "Неправильний пароль.",
+
+		"kAccountModal_Verify": "Підтвердити електронну пошту",
+		"kAccountModal_AccountSettings": "Налаштування облікового запису",
+		"kAccountModal_ResetPassword": "Забули пароль?",
+
+		"kAccountModal_NewPassword": "Новий пароль",
+		"kAccountModal_ConfirmNewPassword": "Підтвердьте новий пароль",
+		"kAccountModal_CurrentPassword": "Поточний пароль",
+		"kAccountModal_ConfirmPassword": "Підтвердьте пароль",
+		"kAccountModal_HideFlag": "Приховувати прапор моєї поточної країни",
+
+		"kMissingCaptcha": "Підтвердьте, що ви не робот.",
+		"kPasswordsMustMatch": "Паролі мають збігатися.",
+		"kAccountModal_VerifyText": "Код надіслано на адресу {0}. Щоб підтвердити обліковий запис, введіть його нижче.",
+		"kAccountModal_VerifyPasswordResetText": "Код надіслано на адресу {0}. Щоб скинути пароль, введіть його нижче.",
+		"kAccountModal_PasswordResetSuccess": "Ваш пароль успішно змінено. Тепер ви можете увійти з новим паролем.",
+
+		"kNotLoggedIn": "Ви не увійшли до системи"
+	}
+}

@@ -1,0 +1,100 @@
+{
+	"languageName": "Bahasa Indonesia",
+	"translatedLanguageName": "Indonesian",
+	"flag": "🇮🇩",
+	"author": "indonesia1331",
+
+	"stringKeys": {
+		"kGeneric_CollabVM": "CollabVM",
+		"kGeneric_Yes": "Ya",
+		"kGeneric_No": "Tidak",
+		"kGeneric_Ok": "OK",
+		"kGeneric_Cancel": "Membatalkan",
+		"kGeneric_Send": "Mengirim",
+		"kGeneric_Understood": "Dipahami",
+		"kGeneric_Username": "Nama belakang",
+		"kGeneric_Password": "Kata sandi",
+		"kGeneric_Login": "Gabung",
+		"kGeneric_Register": "Daftar",
+		"kGeneric_EMail": "E-Mail",
+		"kGeneric_DateOfBirth": "Tanggal lahir",
+		"kGeneric_VerificationCode": "Kode verifikasi",
+		"kGeneric_Verify": "Memeriksa",
+		"kGeneric_Update": "Memperbarui",
+		"kGeneric_Logout": "Keluar",
+
+		"kWelcomeModal_Header": "Selamat datang di CollabVM",
+
+		"kSiteButtons_Home": "Beranda",
+		"kSiteButtons_FAQ": "FAQ",
+		"kSiteButtons_Rules": "Aturan",
+		"kSiteButtons_DarkMode": "Mode Gelap",
+		"kSiteButtons_LightMode": "Mode Terang",
+		"kSiteButtons_Languages": "Bahasa",
+
+		"kVM_UsersOnlineText": "Pengguna Daring:",
+
+		"kVM_TurnTimeTimer": "Gilirannya berakhir dalam {0} detik.",
+		"kVM_WaitingTurnTimer": "Menunggu giliran dalam {0} detik.",
+		"kVM_VoteCooldownTimer": "Harap tunggu {0} detik sebelum memulai pemungutan suara lainnya.",
+
+		"kVM_VoteForResetTitle": "Apakah Anda ingin menyetel ulang VM?",
+		"kVM_VoteTimer": "Pemungutan suara berakhir dalam {0} detik",
+
+		"kVMButtons_TakeTurn": "Mengambil giliran",
+		"kVMButtons_EndTurn": "Akhiri Putaran",
+		"kVMButtons_ChangeUsername": "Ubah Nama Pengguna",
+		"kVMButtons_Keyboard": "Keyboard",
+		"KVMButtons_CtrlAltDel": "Ctrl+Alt+Del",
+
+		"kVMButtons_VoteForReset": "Pilih Reset",
+		"kVMButtons_Screenshot": "Screenshot",
+
+		"kQEMUMonitor": "Pemantau QEMU",
+		"kAdminVMButtons_PassVote": "Lulus pemungutan suara",
+		"kAdminVMButtons_CancelVote": "Batalkan Suara",
+
+		"kAdminVMButtons_Restore": "Memulihkan",
+		"kAdminVMButtons_Reboot": "Menyalakan ulang",
+		"kAdminVMButtons_ClearTurnQueue": "Hapus Antrian Putar",
+		"kAdminVMButtons_BypassTurn": "Lewati Putaran",
+		"kAdminVMButtons_IndefiniteTurn": "Putaran Tidak Terbatas",
+		"kAdminVMButtons_GhostTurnOn": "Nyalakan Hantu (Aktif)",
+		"kAdminVMButtons_GhostTurnOff": "Matikan Hantu (Mati)",
+
+		"kAdminVMButtons_Ban": "Ban",
+		"kAdminVMButtons_Kick": "Kick",
+		"kAdminVMButtons_TempMute": "Bisu Sementara",
+		"kAdminVMButtons_IndefMute": "Bisu Tanpa Batas",
+		"kAdminVMButtons_Unmute": "kabut mendung",
+		"kAdminVMButtons_GetIP": "Dapatkan IP",
+
+		"kVMPrompts_AdminChangeUsernamePrompt": "Masukkan nama pengguna baru untuk {0}:",
+		"kVMPrompts_AdminRestoreVMPrompt": "Apakah Anda yakin ingin memulihkan VM?",
+		"kVMPrompts_EnterNewUsernamePrompt": "Masukkan nama pengguna baru, atau biarkan kolom kosong untuk diberi nama pengguna tamu",
+
+		"kError_UnexpectedDisconnection": "Anda telah terputus dari server.",
+		"kError_UsernameTaken": "nama pengguna itu telah terpakai",
+		"kError_UsernameInvalid": "Nama pengguna hanya boleh berisi angka, huruf, spasi, tanda hubung, garis bawah, dan titik, dan harus terdiri dari 3 hingga 20 karakter.",
+		"kError_UsernameBlacklisted": "Nama pengguna itu telah masuk daftar hitam.",
+		"kError_IncorrectPassword": "Kata kunci Salah.",
+
+		"kAccountModal_Verify": "Verifikasi email",
+		"kAccountModal_AccountSettings": "Pengaturan akun",
+		"kAccountModal_ResetPassword": "Atur Ulang Kata Sandi",
+
+		"kAccountModal_NewPassword": "Kata Sandi Baru",
+		"kAccountModal_ConfirmNewPassword": "Konfirmasi Password Baru",
+		"kAccountModal_CurrentPassword": "Kata Sandi Saat Ini",
+		"kAccountModal_ConfirmPassword": "Konfirmasi Sandi",
+		"kAccountModal_HideFlag": "Sembunyikan Bendera Negara saya",
+
+		"kMissingCaptcha": "Silakan isi captchanya.",
+		"kPasswordsMustMatch": "Kata sandi harus cocok.",
+		"kAccountModal_VerifyText": "Kami mengirimkan E-Mail ke {0}. Untuk memverifikasi akun Anda, silakan masukkan kode 8 digit dari E-Mail di bawah ini.",
+		"kAccountModal_VerifyPasswordResetText": "Kami mengirimkan E-Mail ke {0}. Untuk mereset kata sandi Anda, silakan masukkan kode 8 digit dari E-Mail di bawah ini.",
+		"kAccountModal_PasswordResetSuccess": "Kata sandi Anda telah berhasil diubah. Anda sekarang dapat masuk dengan kata sandi baru Anda.",
+
+		"kNotLoggedIn": "Belum masuk"
+	}
+}

@@ -1,0 +1,97 @@
+{
+	"languageName": "日本語",
+	"translatedLanguageName": "Japanese",
+	"flag": "🇯🇵",
+	"author": "pap",
+
+	"stringKeys": {
+		"kGeneric_CollabVM": "CollabVM",
+		"kGeneric_Yes": "はい",
+		"kGeneric_No": "いいえ",
+		"kGeneric_Ok": "OK",
+		"kGeneric_Cancel": "キャンセル",
+		"kGeneric_Send": "送信",
+		"kGeneric_Understood": "理解しました",
+		"kGeneric_Username": "ユーザー名",
+		"kGeneric_Password": "パスワード",
+		"kGeneric_Login": "ログイン",
+		"kGeneric_Register": "登録",
+		"kGeneric_EMail": "Eメール/メールアドレス",
+		"kGeneric_DateOfBirth": "生年月日",
+		"kGeneric_VerificationCode": "認証コード",
+		"kGeneric_Verify": "認証",
+		"kGeneric_Update": "更新",
+		"kGeneric_Logout": "ログアウト",
+
+		"kWelcomeModal_Header": "CollabVMへようこそ",
+
+		"kSiteButtons_Home": "ホーム",
+		"kSiteButtons_FAQ": "FAQ（よくある質問）",
+		"kSiteButtons_Rules": "ルール",
+		"kSiteButtons_DarkMode": "ダークモード",
+		"kSiteButtons_LightMode": "ライトモード",
+		"kSiteButtons_Languages": "言語",
+
+		"kVM_UsersOnlineText": "ユーザー数:",
+
+		"kVM_TurnTimeTimer": "{0} 秒後にあなたのターンが終了します。",
+		"kVM_WaitingTurnTimer": "{0} 秒後にあなたのターンが来ます。",
+		"kVM_VoteCooldownTimer": "次の投票を開始する前に、{0} 秒間お待ちください。",
+
+		"kVM_VoteForResetTitle": "マシンの再起動を行いますか？",
+		"kVM_VoteTimer": "投票は {0} 秒後に終了します。",
+
+		"kVMButtons_TakeTurn": "ターンを得る",
+		"kVMButtons_EndTurn": "ターンを終了する",
+		"kVMButtons_ChangeUsername": "ユーザー名の変更",
+		"kVMButtons_Keyboard": "仮想キーボード",
+		"KVMButtons_CtrlAltDel": "Ctrl+Alt+Del",
+
+		"kVMButtons_VoteForReset": "再起動の投票",
+		"kVMButtons_Screenshot": "スクリーンショット",
+
+		"kQEMUMonitor": "QEMU Monitor",
+		"kAdminVMButtons_PassVote": "投票をスキップ",
+		"kAdminVMButtons_CancelVote": "投票をキャンセル",
+
+		"kAdminVMButtons_Restore": "復元",
+		"kAdminVMButtons_Reboot": "再起動",
+		"kAdminVMButtons_ClearTurnQueue": "ターンのキューをクリア",
+		"kAdminVMButtons_BypassTurn": "ターンをスキップ",
+		"kAdminVMButtons_IndefiniteTurn": "無期限ターン",
+
+		"kAdminVMButtons_Ban": "禁止(Ban)",
+		"kAdminVMButtons_Kick": "追放",
+		"kAdminVMButtons_TempMute": "一時的なミュート",
+		"kAdminVMButtons_IndefMute": "無期限ミュート",
+		"kAdminVMButtons_Unmute": "ミュート解除",
+		"kAdminVMButtons_GetIP": "IPの入手",
+
+		"kVMPrompts_AdminChangeUsernamePrompt": "{0} の新しいユーザー名を入力してください:",
+		"kVMPrompts_AdminRestoreVMPrompt": "マシンの復元をしますか？",
+		"kVMPrompts_EnterNewUsernamePrompt": "ユーザー名を入力するか、フィールドを空白にしてOKをクリックしてください。(空白にした場合、ゲストユーザーになります。)",
+
+		"kError_UnexpectedDisconnection": "サーバーから切断されました。",
+		"kError_UsernameTaken": "ユーザー名はすでに存在しています。",
+		"kError_UsernameInvalid": "ユーザーネームは3文字から20文字以内にしなければいけず、かつユーザーネームに入れられる文字は数字、アルファベット、スペース(半角)、ダッシュ記号、アンダースコア、ドットのみです。",
+		"kError_UsernameBlacklisted": "そのユーザー名はブラックリストに入っています。",
+		"kError_IncorrectPassword": "パスワードが間違っています。",
+
+		"kAccountModal_Verify": "Eメールの確認",
+		"kAccountModal_AccountSettings": "アカウントの設定",
+		"kAccountModal_ResetPassword": "パスワードの再設定",
+
+		"kAccountModal_NewPassword": "新しいパスワード",
+		"kAccountModal_ConfirmNewPassword": "新しいパスワードの再確認",
+		"kAccountModal_CurrentPassword": "現在のパスワード",
+		"kAccountModal_ConfirmPassword": "パスワードの再確認",
+
+		"kMissingCaptcha": "Captcha認証を完了してください。",
+		"kPasswordsMustMatch": "「新しいパスワード」と「新しいパスワードの再確認」が一致していません。",
+		"kAccountModal_VerifyText": "{0} へ確認メールを送信しました。アカウントを認証するために、メールに書いてある8桁のコードを下のボックスへ入力してください。",
+		"kAccountModal_VerifyPasswordResetText": "{0}へ確認メールを送信しました。パスワードをリセットするために、メールに書いてある8桁のコードを下のボックスへ入力してください。",
+		"kAccountModal_PasswordResetSuccess": "パスワードの変更が完了しました。ログイン時には入力した新しいパスワードを使用してください。",
+
+		"kNotLoggedIn": "ログインしていません"
+	}
+}

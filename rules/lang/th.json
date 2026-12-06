@@ -1,0 +1,97 @@
+{
+	"languageName": "ประเทศไทย",
+	"translatedLanguageName": "Thai",
+	"flag": "🇹🇭",
+	"author": "Thailand39544",
+
+	"stringKeys": {
+		"kGeneric_CollabVM": "CollabVM",
+		"kGeneric_Yes": "ใช่",
+		"kGeneric_No": "เลขที่",
+		"kGeneric_Ok": "ตกลง",
+		"kGeneric_Cancel": "ยกเลิก",
+		"kGeneric_Send": "ส่ง",
+		"kGeneric_Understood": "เข้าใจแล้ว",
+		"kGeneric_Username": "ชื่อผู้ใช้",
+		"kGeneric_Password": "รหัสผ่าน",
+		"kGeneric_Login": "เข้าสู่ระบบ",
+		"kGeneric_Register": "ลงทะเบียน",
+		"kGeneric_EMail": "อีเมล",
+		"kGeneric_DateOfBirth": "วันเกิด",
+		"kGeneric_VerificationCode": "รหัสยืนยัน",
+		"kGeneric_Verify": "ตรวจสอบ",
+		"kGeneric_Update": "อัปเดต",
+		"kGeneric_Logout": "ออกจากระบบ",
+
+		"kWelcomeModal_Header": "ยินดีต้อนรับสู่ CollabVM",
+
+		"kSiteButtons_Home": "บ้าน",
+		"kSiteButtons_FAQ": "คำถามที่พบบ่อย",
+		"kSiteButtons_Rules": "กฎ",
+		"kSiteButtons_DarkMode": "โหมดมืด",
+		"kSiteButtons_LightMode": "โหมดแสง",
+		"kSiteButtons_Languages": "ภาษา",
+
+		"kVM_UsersOnlineText": "ผู้ใช้ออนไลน์:",
+
+		"kVM_TurnTimeTimer": "เทิร์นจะหมดอายุใน {0} วินาที",
+		"kVM_WaitingTurnTimer": "กำลังรอการเลี้ยวใน {0} วินาที",
+		"kVM_VoteCooldownTimer": "โปรดรอ {0} วินาทีก่อนที่จะเริ่มโหวตอีกครั้ง",
+
+		"kVM_VoteForResetTitle": "คุณต้องการรีเซ็ต VM หรือไม่?",
+		"kVM_VoteTimer": "การโหวตจะสิ้นสุดใน {0} วินาที",
+
+		"kVMButtons_TakeTurn": "เลี้ยว",
+		"kVMButtons_EndTurn": "สิ้นสุดเทิร์น",
+		"kVMButtons_ChangeUsername": "เปลี่ยนชื่อผู้ใช้",
+		"kVMButtons_Keyboard": "คีย์บอร์ด",
+		"KVMButtons_CtrlAltDel": "Ctrl+Alt+Del",
+
+		"kVMButtons_VoteForReset": "โหวตเพื่อรีเซ็ต",
+		"kVMButtons_Screenshot": "ภาพหน้าจอ",
+
+		"kQEMUMonitor": "จอภาพ QEMU",
+		"kAdminVMButtons_PassVote": "โหวตผ่าน",
+		"kAdminVMButtons_CancelVote": "ยกเลิกการลงคะแนน",
+
+		"kAdminVMButtons_Restore": "คืนค่า",
+		"kAdminVMButtons_Reboot": "รีบูต",
+		"kAdminVMButtons_ClearTurnQueue": "ล้างคิวเลี้ยว",
+		"kAdminVMButtons_BypassTurn": "บายพาสเทิร์น",
+		"kAdminVMButtons_IndefiniteTurn": "เลี้ยวไม่มีกำหนด",
+
+		"kAdminVMButtons_Ban": "ห้าม",
+		"kAdminVMButtons_Kick": "เตะ",
+		"kAdminVMButtons_TempMute": "ปิดเสียงชั่วคราว",
+		"kAdminVMButtons_IndefMute": "ปิดเสียงไม่มีกำหนด",
+		"kAdminVMButtons_Unmute": "เปิดเสียง",
+		"kAdminVMButtons_GetIP": "รับไอพี",
+
+		"kVMPrompts_AdminChangeUsernamePrompt": "ป้อนชื่อผู้ใช้ใหม่สำหรับ {0}:",
+		"kVMPrompts_AdminRestoreVMPrompt": "คุณแน่ใจหรือไม่ว่าต้องการกู้คืน VM?",
+		"kVMPrompts_EnterNewUsernamePrompt": "ป้อนชื่อผู้ใช้ใหม่ หรือเว้นว่างไว้เพื่อกำหนดชื่อผู้ใช้ของแขก",
+
+		"kError_UnexpectedDisconnection": "คุณถูกตัดการเชื่อมต่อจากเซิร์ฟเวอร์",
+		"kError_UsernameTaken": "ชื่อผู้ใช้นั้นถูกใช้ไปแล้ว",
+		"kError_UsernameInvalid": "ชื่อผู้ใช้สามารถมีได้เฉพาะตัวเลข ตัวอักษร ช่องว่าง ขีดกลาง ขีดล่าง และจุด และต้องมีความยาวระหว่าง 3 ถึง 20 อักขระ",
+		"kError_UsernameBlacklisted": "ชื่อผู้ใช้นั้นถูกขึ้นบัญชีดำ",
+		"kError_IncorrectPassword": "รหัสผ่านผิดพลาด.",
+
+		"kAccountModal_Verify": "ตรวจสอบอีเมล์",
+		"kAccountModal_AccountSettings": "การตั้งค่าบัญชี",
+		"kAccountModal_ResetPassword": "รีเซ็ตรหัสผ่าน",
+
+		"kAccountModal_NewPassword": "รหัสผ่านใหม่",
+		"kAccountModal_ConfirmNewPassword": "ยืนยันรหัสผ่านใหม่",
+		"kAccountModal_CurrentPassword": "รหัสผ่านปัจจุบัน",
+		"kAccountModal_ConfirmPassword": "ยืนยันรหัสผ่าน",
+
+		"kMissingCaptcha": "กรุณากรอกแคปช่า",
+		"kPasswordsMustMatch": "รหัสผ่านต้องตรงกัน.",
+		"kAccountModal_VerifyText": "เราส่งอีเมลไปที่ {0} เพื่อยืนยันบัญชีของคุณ กรุณากรอกรหัส 8 หลักจากอีเมลด้านล่าง",
+		"kAccountModal_VerifyPasswordResetText": "เราส่งอีเมลไปที่ {0} หากต้องการรีเซ็ตรหัสผ่าน กรุณากรอกรหัส 8 หลักจากอีเมลด้านล่าง",
+		"kAccountModal_PasswordResetSuccess": "รหัสผ่านของคุณถูกเปลี่ยนเรียบร้อยแล้ว ตอนนี้คุณสามารถเข้าสู่ระบบด้วยรหัสผ่านใหม่ของคุณได้แล้ว",
+
+		"kNotLoggedIn": "ไม่ได้เข้าสู่ระบบ"
+	}
+}

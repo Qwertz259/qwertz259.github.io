@@ -1,0 +1,398 @@
+<!DOCTYPE html><html prefix="og: https://ogp.me/ns#" data-bs-theme="dark"><head><script type="module" src="/html.97c05b7f.js"></script><link rel="stylesheet" href="/html.a9d33c95.css">
+        <title>CollabVM</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta charset="utf-8">
+        <link href="/html.c92073ef.css" rel="stylesheet" type="text/css">
+        <link href="/html.ab0485ab.css" rel="stylesheet" type="text/css">
+        <link rel="preload" href="/NotoColorEmoji.2f73c7ac.ttf" as="font" type="font/tff" crossorigin="">
+        <script src="/html.03c843fe.js" crossorigin="anonymous"></script>
+        <link rel="icon" href="/favicon.277a906c.ico">
+        <meta name="description" content="Take turns controlling online virtual machines with complete strangers, on CollabVM!">
+        <meta name="darkreader-lock">
+        <!-- Opengraph -->
+        <meta property="og:type" content="website">
+        <meta property="og:title" content="CollabVM">
+        <meta property="og:url" content="https://computernewb.com/collab-vm/">
+        <meta property="og:description" content="Take turns controlling online virtual machines with complete strangers, on CollabVM!">
+        <meta property="og:site_name" content="Computernewb">
+        <meta property="og:image" content="https://computernewb.com/collab-vm/desktop.png">
+    </head>
+    <body>
+        <div class="modal fade" id="qemuMonitorModal" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 id="qemuModalHeader" class="modal-title"></h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <textarea id="qemuMonitorOutput" readonly="" class="form-control"></textarea>
+                        <div class="input-group">
+                            <input type="text" id="qemuMonitorInput" class="form-control" placeholder="Command">
+                            <button class="btn btn-outline-secondary btn-primary" type="button" id="qemuMonitorSendBtn"></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    <div class="modal fade" id="welcomeModal" tabindex="-1" data-bs-backdrop="static" data-bs-keyboard="false" aria-labelledby="welcomeModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 id="welcomeModalHeader"></h1>
+                </div>
+                <div class="modal-body" id="welcomeModalBody">
+                    <p id="welcomeModalLead"></p>
+                    <p>Before continuing, please familiarize yourself with our rules:</p>
+<h3>R1. Don't abuse exploits.</h3>
+<p>If you find a flaw in the service, please contact us at staff@computernewb.com. Abusing exploits will result in a permanent ban.</p>
+<h3>R2. Don't impersonate other users.</h3>
+<p>Impersonating other members is not allowed. You will be banned.</p>
+<h3>R3. One vote per person.</h3>
+<p>You may not abuse any methods which let you vote more than once. Violators will be banned.</p>
+<h3>R4. No Remote Administration Tools.</h3>
+<p>Don't abuse tools like TeamViewer to unfairly take control over the VM. Wait your turn like everyone else.</p>
+<h3>R5. Don't bypass CollabNet.</h3>
+<p>Sites are blocked for a reason. If you think a website shouldn't be blocked, send us an email at <a href="mailto:staff@computernewb.com">staff@computernewb.com</a>.</p>
+<h3>R6. No toxicity.</h3>
+<p>Toxicity is not allowed. This would include actions like purposefully destroying a user's session, attacking them based on their characteristics ("hate speech"), or just generally being a jerk. </p>
+<h3>NSFW Warning</h3> 
+<p>While we give a good effort to keep NSFW content off the main VMs through content blocking and moderation, people will occasionally slip it through. Please use your best judgement and do not use CollabVM in an environment where such material should not be seen.</p>
+<p>In addition, using CollabVM to violate US federal law or NJ state law will result in an immediate permanent ban, and your actions reported if necessary. </p>
+                </div>
+                <div class="modal-footer">
+                        <button type="button" id="welcomeModalDismiss" class="btn btn-primary" data-bs-dismiss="modal"></button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-md">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Login</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="alert alert-danger alert-dismissible" id="badPasswordAlert" role="alert">
+                        <span id="badPasswordAlertText"></span>
+                        <button type="button" class="btn-close" aria-label="Close" id="incorrectPasswordDismissBtn"></button>
+                    </div>
+                    <div class="input-group">
+                        <input type="hidden" name="username" id="adminInputVMID">
+                        <span class="input-group-text" id="loginModalPasswordText"></span>
+                        <input id="adminPassword" type="password" class="form-control" name="password">   
+                    </div>
+
+				</div>
+				<div class="modal-footer">
+				    <button type="button" id="loginButton" class="btn btn-primary"></button>
+				</div>
+			</div>
+		</div>
+	</div>
+    <div class="modal fade" id="accountModal" tabindex="-1" aria-labelledby="accountModalLabel" aria-hidden="true">
+		<div class="modal-dialog modal-lg">
+			<div class="modal-content">
+				<div class="modal-header">
+					<h5 class="modal-title" id="accountModalTitle"></h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+				</div>
+				<div class="modal-body">
+                    <div class="alert alert-danger alert-dismissible" id="accountModalError" role="alert">
+                        <span id="accountModalErrorText"></span>
+                        <button type="button" class="btn-close" aria-label="Close" id="accountModalErrorDismiss"></button>
+                    </div>
+                    <div class="alert alert-success alert-dismissible" id="accountModalSuccess" role="alert">
+                        <span id="accountModalSuccessText"></span>
+                        <button type="button" class="btn-close" aria-label="Close" id="accountModalSuccessDismiss"></button>
+                    </div>
+                    <div id="accountLoginSection">
+                        <form id="accountLoginForm">
+                            <label for="accountLoginUsername" id="accountLoginUsernameLabel"></label><br>
+                            <input id="accountLoginUsername" type="text" class="form-control" name="username" required=""><br>
+                            <label for="accountLoginPassword" id="accountLoginPasswordLabel"></label><br>
+                            <input id="accountLoginPassword" type="password" class="form-control" name="password" required=""><br>
+                            <div id="accountLoginCaptchaContainer"></div>
+                            <div id="accountLoginReCaptchaContainer"></div>
+                            <div id="accountLoginTurnstileContainer"></div>
+                            <button type="submit" class="btn btn-primary" id="accountModalLoginBtn"></button> <button type="button" class="btn btn-secondary" id="accountForgotPasswordButton"></button>
+                        </form>
+                    </div>
+                    <div id="accountRegisterSection">
+                        <form id="accountRegisterForm">
+                            <label for="accountRegisterEmail" id="accountRegisterEmailLabel"></label><br>
+                            <input id="accountRegisterEmail" type="email" class="form-control" name="email" required=""><br>
+                            <label for="accountRegisterUsername" id="accountRegisterUsernameLabel"></label><br>
+                            <input id="accountRegisterUsername" type="text" class="form-control" name="username" required=""><br>
+                            <label for="accountRegisterPassword" id="accountRegisterPasswordLabel"></label><br>
+                            <input id="accountRegisterPassword" type="password" class="form-control" name="password" required=""><br>
+                            <label for="accountRegisterConfirmPassword" id="accountRegisterConfirmPasswordLabel"></label><br>
+                            <input id="accountRegisterConfirmPassword" type="password" class="form-control" name="confirmpassword" required=""><br>
+                            <label for="accountRegisterDateOfBirth" id="accountRegisterDateOfBirthLabel"></label><br>
+                            <input id="accountRegisterDateOfBirth" type="date" class="form-control" name="dateofbirth" required=""><br>
+                            <div id="accountRegisterCaptchaContainer"></div>
+                            <div id="accountRegisterReCaptchaContainer"></div>
+                            <div id="accountRegisterTurnstileContainer"></div>
+                            <button type="submit" class="btn btn-primary" id="accountModalRegisterBtn"></button>
+                        </form>
+                    </div>
+                    <div id="accountVerifyEmailSection">
+                        <center>
+                            <i class="fa-solid fa-envelope" style="font-size: 12rem"></i>
+                            <p id="accountVerifyEmailText"></p>
+                            <form id="accountVerifyEmailForm">
+                                <label for="accountVerifyEmailCode" id="accountVerifyEmailCodeLabel"></label><br>
+                                <input id="accountVerifyEmailCode" type="text" class="form-control" name="code" required=""><br>
+                                <label for="accountVerifyEmailPassword" id="accountVerifyEmailPasswordLabel"></label><br>
+                                <input id="accountVerifyEmailPassword" type="password" class="form-control" name="password" required=""><br>
+                                <button type="submit" class="btn btn-primary" id="accountModalVerifyEmailBtn"></button>
+                            </form>
+                        </center>
+                    </div>
+                    <div id="accountSettingsSection">
+                        <form id="accountSettingsForm">
+                            <label for="accountSettingsEmail" id="accountSettingsEmailLabel"></label><br>
+                            <input id="accountSettingsEmail" type="email" class="form-control" name="email" required=""><br>
+                            <label for="accountSettingsUsername" id="accountSettingsUsernameLabel"></label><br>
+                            <input id="accountSettingsUsername" type="text" class="form-control" name="username" required=""><br>
+                            <label for="accountSettingsNewPassword" id="accountSettingsNewPasswordLabel"></label>
+                            <input id="accountSettingsNewPassword" type="password" class="form-control" name="password"><br>
+                            <label for="accountSettingsConfirmNewPassword" id="accountSettingsConfirmNewPasswordLabel"></label>
+                            <input id="accountSettingsConfirmNewPassword" type="password" class="form-control" name="confirmpassword"><br>
+                            <label for="accountSettingsCurrentPassword" id="accountSettingsCurrentPasswordLabel"></label>
+                            <input id="accountSettingsCurrentPassword" type="password" class="form-control" name="currentpassword" required=""><br>
+                            <input type="checkbox" id="hideFlagCheckbox" class="form-check-input"> <label for="hideFlagCheckbox" id="hideFlagCheckboxLabel"></label><br>
+                            <button type="submit" class="btn btn-primary" id="updateAccountSettingsBtn"></button>
+                        </form>
+                    </div>
+                    <div id="accountResetPasswordSection">
+                        <form id="accountResetPasswordForm">
+                            <label for="accountResetPasswordEmail" id="accountResetPasswordEmailLabel"></label><br>
+                            <input id="accountResetPasswordEmail" type="email" class="form-control" name="email" required=""><br>
+                            <label for="accountResetPasswordUsername" id="accountResetPasswordUsernameLabel"></label>
+                            <input id="accountResetPasswordUsername" type="text" class="form-control" name="username" required=""><br>
+                            <div id="accountResetPasswordCaptchaContainer"></div>
+                            <div id="accountResetPasswordReCaptchaContainer"></div>
+                            <div id="accountResetPasswordTurnstileContainer"></div>
+                            <button type="submit" class="btn btn-primary" id="accountResetPasswordBtn"></button>
+                        </form>
+                    </div>
+                    <div id="accountResetPasswordVerifySection">
+                        <center>
+                            <i class="fa-solid fa-envelope" style="font-size: 12rem"></i>
+                            <p id="accountVerifyPasswordResetText"></p>
+                            <form id="accountResetPasswordVerifyForm">
+                                <label for="accountResetPasswordCode" id="accountResetPasswordCodeLabel"></label><br>
+                                <input id="accountResetPasswordCode" type="text" class="form-control" name="code" required=""><br>
+                                <label for="accountResetPasswordNewPassword" id="accountResetPasswordNewPasswordLabel"></label><br>
+                                <input id="accountResetPasswordNewPassword" type="password" class="form-control" name="password" required=""><br>
+                                <label for="accountResetPasswordConfirmNewPassword" id="accountResetPasswordConfirmNewPasswordLabel"></label><br>
+                                <input id="accountResetPasswordConfirmNewPassword" type="password" class="form-control" name="confirmpassword" required=""><br>
+                                <button type="submit" class="btn btn-primary" id="accountResetPasswordVerifyBtn"></button>
+                            </form>
+                        </center>
+                    </div>
+				</div>
+			</div>
+		</div>
+	</div>
+    <div class="modal fade" id="iaosModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-xl modal-fullscreen-md-down">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="iaosModalHeader"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="iaos-modal-row">
+                        <div class="iaos-modal-info-col">
+                            <div class="card">
+                                <img id="iaosDockCardImg" class="card-img-top">
+                                <div class="card-body">
+                                    <h5 id="iaosDockCardTitle" class="card-title"></h5>
+                                    <p id="iaosDockCardDesc" class="card-text"></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="iaos-modal-table-col">
+                            <ul class="nav nav-tabs" id="iaosTabList" role="tablist"></ul>
+                            <div class="iaos-table-filter-container input-group">
+                                <span id="iaosTableFilterLabel" class="input-group-text"></span>
+                                <input id="iaosTableFilter" class="form-control" type="text">
+                            </div>
+                            <div class="tab-content" id="iaosTabContent"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button id="iaosInsertBtn" type="button" class="btn btn-primary">
+                        <i class="fa-solid fa-compact-disc"></i>
+                        <span id="iaosInsertBtnLabel"></span>
+                    </button>
+                    <button id="iaosEjectBtn" type="button" class="btn btn-danger">
+                        <i class="fa-solid fa-eject"></i>
+                        <span id="iaosEjectBtnLabel"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"><span id="siteNameText"></span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a id="homeBtn" href="#" class="nav-link active" aria-current="page"><i class="fa-solid fa-house"></i> <span id="homeBtnText"></span></a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="https://computernewb.com/collab-vm/faq/" class="nav-link"><i class="fa-solid fa-circle-question"></i> <span id="faqBtnText"></span></a>
+                        </li>
+                        <li class="nav-item">
+                            <a id="rulesBtn" href="#" class="nav-link"><i class="fa-solid fa-clipboard-check"></i> <span id="rulesBtnText"></span></a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="https://computernewb.com/discord/" class="nav-link"><i class="fa-brands fa-discord"></i> Discord</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="https://reddit.com/r/collabvm" class="nav-link"><i class="fa-brands fa-reddit"></i> Subreddit</a>
+                        </li>
+                        <li class="nav-item">
+                            <a rel="me" class="nav-link" href="https://fedi.computernewb.com/@collabvm"><i class="fa-brands fa-mastodon"></i> Mastodon</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="https://computernewb.com/collab-vm/user-vm" class="nav-link"><i class="fa-solid fa-user"></i> UserVM</a>
+                        </li>
+                        <li class="nav-item">
+                            <a id="toggleThemeBtn" href="#" class="nav-link"><span id="toggleThemeIcon"></span> <span id="toggleThemeBtnText"></span></a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a id="languageDropdownLink" class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="fa-solid fa-globe"></i> <span id="languageDropdownText"></span>
+                            </a>
+                            <div class="dropdown-menu dropdown-menu-end" aria-labelledby="languageDropdownLink">
+                                <span id="languageDropdown"></span>
+                                <a class="dropdown-item" href="https://github.com/computernewb/collab-vm-1.2-webapp/wiki/Contributing-a-Language" target="_blank"><i class="fa-solid fa-plus"></i> Add Yours</a>
+                            </div>
+                        </li>
+                    </ul>
+                    <div class="navbar-text dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="accountDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fa-solid fa-user"></i> <span id="accountDropdownUsername"></span>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end" aria-labelledby="accountDropdownMenuLink">
+                            <a class="dropdown-item" href="#" id="accountLoginButton"></a>
+                            <a class="dropdown-item" href="#" id="accountRegisterButton"></a>
+                            <a class="dropdown-item" href="#" id="accountSettingsButton"></a>
+                            <a class="dropdown-item" href="#" id="accountLogoutButton"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <div class="container-fluid" id="vmlist">
+            <div class="row"></div>
+        </div>
+        <div id="vmview">
+            <div id="vmDisplay"></div>
+            <p id="turnstatus"></p>
+            <div id="votePanel" style="display: none">
+                <span id="voteHeaderText"></span><br>
+                <button class="btn btn-success" id="voteYesBtn"><i class="fa-solid fa-check"></i> <span id="voteYesBtnText"></span><span class="badge bg-secondary" id="voteYesLabel"></span></button> <button class="btn btn-danger" id="voteNoBtn"><i class="fa-solid fa-ban"></i> <span id="voteNoBtnText"></span><span class="badge bg-secondary" id="voteNoLabel"></span></button><br>
+                <span id="voteTimeText"></span>
+                <div id="forceVotePanel">
+                    <button class="btn btn-info" id="forceVoteYesBtn"><i class="fa-solid fa-check"></i> <span id="passVoteBtnText"></span></button>
+                    <button class="btn btn-info" id="forceVoteNoBtn"><i class="fa-solid fa-ban"></i> <span id="cancelVoteBtnText"></span></button>
+                </div>
+            </div>
+            <div id="btns">
+                <button class="btn btn-secondary" id="takeTurnBtn"><i class="fa-solid fa-computer-mouse"></i> <span id="turnBtnText"></span></button>
+                <button class="btn btn-secondary" id="oskBtn"><i class="fa-solid fa-keyboard"></i> <span id="oskBtnText"></span></button>
+                <button class="btn btn-secondary" id="changeUsernameBtn"><i class="fa-solid fa-signature"></i> <span id="changeUsernameBtnText"></span></button>
+                <span class="dropdown">
+                    <button class="btn btn-secondary dropdown-toggle" type="button" id="voteButton" data-bs-toggle="dropdown" aria-expanded="false">
+                        <i class="fa-solid fa-check-to-slot"></i>
+                        <span id="voteBtnText"></span>
+                    </button>
+                    <ul class="dropdown-menu" aria-labelledby="voteButton">
+                        <li>
+                            <a class="dropdown-item" href="javascript:void(0)" id="voteResetButton">
+                                <i class="fa-solid fa-rotate-left"></i> <span id="voteForResetBtnText"></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="javascript:void(0)" id="voteRebootButton">
+                                <i class="fa-solid fa-power-off"></i> <span id="voteForRebootBtnText"></span>
+                            </a>
+                        </li>
+                    </ul>
+                </span>
+                <button class="btn btn-secondary" id="screenshotButton"><i class="fa-solid fa-camera"></i> <span id="screenshotBtnText"></span></button>
+                <button class="btn btn-secondary" id="ctrlAltDelBtn"><i class="fa-solid fa-gear"></i> <span id="ctrlAltDelBtnText"></span></button>
+                <button class="btn btn-secondary d-none" id="changeMediaBtn" data-bs-toggle="modal" data-bs-target="#iaosModal"><i class="fa-solid fa-compact-disc"></i> <span id="changeMediaBtnText"></span></button>
+                <div id="staffbtns">
+                    <button class="btn btn-secondary" id="restoreBtn"><i class="fa-solid fa-rotate-left"></i> <span id="restoreBtnText"></span></button>
+                    <button class="btn btn-secondary" id="rebootBtn"><i class="fa-solid fa-power-off"></i> <span id="rebootBtnText"></span></button>
+                    <button class="btn btn-secondary" id="clearQueueBtn"><i class="fa-solid fa-eraser"></i> <span id="clearQueueBtnText"></span></button>
+                    <button class="btn btn-secondary" id="bypassTurnBtn"><i class="fa-solid fa-forward"></i> <span id="bypassTurnBtnText"></span></button>
+                    <button class="btn btn-secondary" id="endTurnBtn"><i class="fa-solid fa-ban"></i>  <span id="endTurnBtnText"></span></button>
+                    <button class="btn btn-secondary" id="pauseTurnsBtn"><i class="fa-solid fa-pause"></i> <span id="pauseTurnsBtnText"></span></button>
+                    <button class="btn btn-secondary" id="ghostTurnBtn"><i class="fa-solid fa-ghost"></i> <span id="ghostTurnBtnText"></span></button>
+                    <button class="btn btn-secondary" id="qemuMonitorBtn" data-bs-toggle="modal" data-bs-target="#qemuMonitorModal"><i class="fa-solid fa-terminal"></i> <span id="qemuMonitorBtnText"></span></button>
+                </div>
+            </div>
+            <div class="osk-container d-none" id="osk-container">
+                <div class="osk-main"></div>
+
+                <div class="controlArrows">
+                    <div class="osk-control"></div>
+                    <div class="osk-arrows"></div>
+                </div>
+
+                <div class="numPad">
+                    <div class="osk-numpad"></div>
+                    <div class="osk-numpadEnd"></div>
+                </div>
+            </div>
+            <div class="row container-fluid">
+                <div class="col-md-4">
+                    <div class="table-responsive username-table">
+                        <table class="table table-hover table-borderless">
+                            <thead>
+                                <tr><th class="bg-body-tertiary"><i class="fa-solid fa-user"></i> <span id="usersOnlineText"></span> (<span id="onlineusercount"></span>)</th>
+                            </tr></thead>
+                            <tbody id="userlist"></tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="col-md-8">
+                    <div class="table-responsive chat-table" id="chatListDiv">
+                        <table class="table table-hover table-borderless">
+                            <tbody id="chatList">
+
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="input-group">
+                        <span class="input-group-text username-unregistered" id="username"></span>
+                        <input type="text" class="form-control" id="chat-input">
+                        <div class="input-group-text" id="xssCheckboxContainer">
+                            <input class="form-check-input" type="checkbox" value="" id="xssCheckbox">
+                            <label class="form-check-label" for="xssCheckbox">XSS</label>
+                        </div>
+                        <button class="btn btn-primary" type="button" id="sendChatBtn"><i class="fa-solid fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script type="module" src="/html.cad412a0.js"></script>
+    
+
+</body></html>

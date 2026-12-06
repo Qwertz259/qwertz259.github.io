@@ -1,0 +1,100 @@
+{
+	"languageName": "Türkçe",
+	"translatedLanguageName": "Turkish",
+	"flag": "🇹🇷",
+	"author": "enescetinkal",
+
+	"stringKeys": {
+		"kGeneric_CollabVM": "CollabVM",
+		"kGeneric_Yes": "Evet",
+		"kGeneric_No": "Hayır",
+		"kGeneric_Ok": "Tamam",
+		"kGeneric_Cancel": "İptal et",
+		"kGeneric_Send": "Gönder",
+		"kGeneric_Understood": "Anlaşıldı",
+		"kGeneric_Username": "Takma isim",
+		"kGeneric_Password": "Şifre",
+		"kGeneric_Login": "Giriş yap",
+		"kGeneric_Register": "Kayıt ol",
+		"kGeneric_EMail": "E-Mail",
+		"kGeneric_DateOfBirth": "Doğum Tarihi",
+		"kGeneric_VerificationCode": "Doğrulama kodu",
+		"kGeneric_Verify": "Doğrula",
+		"kGeneric_Update": "Güncelle",
+		"kGeneric_Logout": "Çıkış yap",
+
+		"kWelcomeModal_Header": "CollabVM'e hoşgeldiniz.",
+
+		"kSiteButtons_Home": "Ev",
+		"kSiteButtons_FAQ": "SSS",
+		"kSiteButtons_Rules": "Kurallar",
+		"kSiteButtons_DarkMode": "Koyu Mod",
+		"kSiteButtons_LightMode": "Açık Mod",
+		"kSiteButtons_Languages": "Diller",
+
+		"kVM_UsersOnlineText": "Çevrimiçi kişiler:",
+
+		"kVM_TurnTimeTimer": "Sıranız {0} saniye içinde bitecektir.",
+		"kVM_WaitingTurnTimer": "Sıranızın gelmesi için {0} saniye bekleyin. ",
+		"kVM_VoteCooldownTimer": "Oylama yapmadan önce lütfen {0} saniye bekleyin.",
+
+		"kVM_VoteForResetTitle": "Bu VM'i sıfırlamak istermisin?",
+		"kVM_VoteTimer": "Oylama {0} saniye içinde bitecek.",
+
+		"kVMButtons_TakeTurn": "Sıra al",
+		"kVMButtons_EndTurn": "Sıranı sonlandır",
+		"kVMButtons_ChangeUsername": "Takma ismini değiştir",
+		"kVMButtons_Keyboard": "Klavye",
+		"KVMButtons_CtrlAltDel": "Ctrl+Alt+Del",
+
+		"kVMButtons_VoteForReset": "Sıfırlamak için oylama aç",
+		"kVMButtons_Screenshot": "Ekran görüntüsü",
+
+		"kQEMUMonitor": "QEMU Monitörü",
+		"kAdminVMButtons_PassVote": "Oyu geçir",
+		"kAdminVMButtons_CancelVote": "Oyu iptal et",
+
+		"kAdminVMButtons_Restore": "Geri Yükle",
+		"kAdminVMButtons_Reboot": "Yeniden başlat",
+		"kAdminVMButtons_ClearTurnQueue": "Bekleyen sıraları temizle",
+		"kAdminVMButtons_BypassTurn": "Sırayı atla",
+		"kAdminVMButtons_IndefiniteTurn": "Sonsuz sıra",
+		"kAdminVMButtons_GhostTurnOn": "Gizli sıra (Açık)",
+		"kAdminVMButtons_GhostTurnOff": "Gizli sıra (Kapalı)",
+
+		"kAdminVMButtons_Ban": "Ban",
+		"kAdminVMButtons_Kick": "At",
+		"kAdminVMButtons_TempMute": "Geçici Mute",
+		"kAdminVMButtons_IndefMute": "Kalıcı Mute",
+		"kAdminVMButtons_Unmute": "Mute'u sil",
+		"kAdminVMButtons_GetIP": "IP'yi al",
+
+		"kVMPrompts_AdminChangeUsernamePrompt": "{0} için yeni bir isim gir:",
+		"kVMPrompts_AdminRestoreVMPrompt": "VM'i geri yüklemeye eminmisin?",
+		"kVMPrompts_EnterNewUsernamePrompt": "Yeni bir isim gir yada yazı yerini boş tutarak bir misafir ismi al.",
+
+		"kError_UnexpectedDisconnection": "Sunucudan bağlantın kesildi.",
+		"kError_UsernameTaken": "Takma adı başkası aldı.",
+		"kError_UsernameInvalid": "Takma adlar içinde sadece numaralar, harfler, boşluklar, çizgiler, altreler ve noktalar içerir. Ve isimler 3 ve 20 karakter içermelidir.",
+		"kError_UsernameBlacklisted": "Bu takma isim karalistelendi.",
+		"kError_IncorrectPassword": "Yanlış şifre.",
+
+		"kAccountModal_Verify": "E-maili Doğrula",
+		"kAccountModal_AccountSettings": "Hesap Ayarları",
+		"kAccountModal_ResetPassword": "Reset Password",
+
+		"kAccountModal_NewPassword": "Yeni Şifre",
+		"kAccountModal_ConfirmNewPassword": "Yeni Şifreyi Doğrula",
+		"kAccountModal_CurrentPassword": "Şimdiki Şifre",
+		"kAccountModal_ConfirmPassword": "Şifreyi Değiştir",
+		"kAccountModal_HideFlag": "Ülke Bayrağımı Gizle",
+
+		"kMissingCaptcha": "Lütfen Caphta'yı doğrulayın.",
+		"kPasswordsMustMatch": "Şifleler uymalı.",
+		"kAccountModal_VerifyText": "{0} adresine E-mail gönderdik. Hesabınızı doğrulamak için lütfen attığımız E-mail'daki 8 haneli kodu aşağığa girin.",
+		"kAccountModal_VerifyPasswordResetText": "{0} adresine E-mail gönderdik. Şifrenizi sıfırlamak için lütfen attığımız E-mail'daki 8 haneli kodu aşağığa girin.",
+		"kAccountModal_PasswordResetSuccess": "Şifreniz başarılyla değiştirildi. Yeni şifrenizle hesabınıza girebilirsiniz.",
+
+		"kNotLoggedIn": "Giriş Yapılmadı"
+	}
+}

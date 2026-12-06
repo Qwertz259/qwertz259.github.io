@@ -1,0 +1,100 @@
+{
+	"languageName": "Português (Brasil)",
+	"translatedLanguageName": "Brazilian Portuguese",
+	"flag": "🇧🇷",
+	"author": "Iceburg",
+
+	"stringKeys": {
+		"kGeneric_CollabVM": "CollabVM",
+		"kGeneric_Yes": "Sim",
+		"kGeneric_No": "Não",
+		"kGeneric_Ok": "OK",
+		"kGeneric_Cancel": "Cancelar",
+		"kGeneric_Send": "Enviar",
+		"kGeneric_Understood": "Entendido",
+		"kGeneric_Username": "Nome de usuário",
+		"kGeneric_Password": "Senha",
+		"kGeneric_Login": "Fazer login",
+		"kGeneric_Register": "Registrar",
+		"kGeneric_EMail": "E-Mail",
+		"kGeneric_DateOfBirth": "Data de Nascimento",
+		"kGeneric_VerificationCode": "Código de verificação",
+		"kGeneric_Verify": "Verificar",
+		"kGeneric_Update": "Salvar",
+		"kGeneric_Logout": "Sair",
+
+		"kWelcomeModal_Header": "Bem vindo a CollabVM",
+
+		"kSiteButtons_Home": "Início",
+		"kSiteButtons_FAQ": "FAQ",
+		"kSiteButtons_Rules": "Regras",
+		"kSiteButtons_DarkMode": "Modo Escuro",
+		"kSiteButtons_LightMode": "Modo Claro",
+		"kSiteButtons_Languages": "Idiomas",
+
+		"kVM_UsersOnlineText": "Usuários online:",
+
+		"kVM_TurnTimeTimer": "Sua vez expira em {0} segundos.",
+		"kVM_WaitingTurnTimer": "Esperando sua vez em {0} segundos.",
+		"kVM_VoteCooldownTimer": "Aguarde {0} segundos antes de iniciar outra votação.",
+
+		"kVM_VoteForResetTitle": "Deseja redefinir a VM?",
+		"kVM_VoteTimer": "Voto acaba em {0} segundos",
+
+		"kVMButtons_TakeTurn": "Tomar turno",
+		"kVMButtons_EndTurn": "Finalizar turno",
+		"kVMButtons_ChangeUsername": "Mudar nome de usuário",
+		"kVMButtons_Keyboard": "Teclado",
+		"KVMButtons_CtrlAltDel": "Ctrl+Alt+Del",
+
+		"kVMButtons_VoteForReset": "Votar para Redefinir",
+		"kVMButtons_Screenshot": "Captura de tela",
+
+		"kQEMUMonitor": "Monitor QEMU",
+		"kAdminVMButtons_PassVote": "Passar Voto",
+		"kAdminVMButtons_CancelVote": "Cancelar Voto",
+
+		"kAdminVMButtons_Restore": "Redefinir",
+		"kAdminVMButtons_Reboot": "Reiniciar",
+		"kAdminVMButtons_ClearTurnQueue": "Limpar fila de turno",
+		"kAdminVMButtons_BypassTurn": "Ignorar Turno",
+		"kAdminVMButtons_IndefiniteTurn": "Turno infinito",
+		"kAdminVMButtons_GhostTurnOn": "Turno Fantasma (Ativar)",
+		"kAdminVMButtons_GhostTurnOff": "Turno Fantasma (Desativar)",
+
+		"kAdminVMButtons_Ban": "Banir",
+		"kAdminVMButtons_Kick": "Expulsar",
+		"kAdminVMButtons_TempMute": "Mudo temporáriamente",
+		"kAdminVMButtons_IndefMute": "Mudo indefinido",
+		"kAdminVMButtons_Unmute": "Desmudar",
+		"kAdminVMButtons_GetIP": "Obter IP",
+
+		"kVMPrompts_AdminChangeUsernamePrompt": "Digite o novo nome para {0}:",
+		"kVMPrompts_AdminRestoreVMPrompt": "Tem certeza de que deseja restaurar a VM?",
+		"kVMPrompts_EnterNewUsernamePrompt": "Digite um novo nome de usuário ou deixe o campo em branco para receber um nome de usuário convidado",
+
+		"kError_UnexpectedDisconnection": "Você foi desconectado do servidor.",
+		"kError_UsernameTaken": "Esse nome de usuário já está em uso",
+		"kError_UsernameInvalid": "Nomes de usuário podem conter apenas números, letras, espaços, travessões, sublinhados e pontos e devem ter entre 3 e 20 caracteres.",
+		"kError_UsernameBlacklisted": "Esse nome de usuário foi colocado na lista negra.",
+		"kError_IncorrectPassword": "Senha incorreta.",
+
+		"kAccountModal_Verify": "Verificar E-Mail",
+		"kAccountModal_AccountSettings": "Configurações de Conta",
+		"kAccountModal_ResetPassword": "Redefinir senha",
+
+		"kAccountModal_NewPassword": "Nova senha",
+		"kAccountModal_ConfirmNewPassword": "Confirmar nova senha",
+		"kAccountModal_CurrentPassword": "Senha atual",
+		"kAccountModal_ConfirmPassword": "Confirmar senha atual",
+		"kAccountModal_HideFlag": "Ocultar a bandeira do meu país",
+
+		"kMissingCaptcha": "Por favor preencha o captcha.",
+		"kPasswordsMustMatch": "As senhas devem corresponder.",
+		"kAccountModal_VerifyText": "Enviamos um e-mail para {0}. Para verificar sua conta, insira o código de 8 dígitos do e-mail abaixo.",
+		"kAccountModal_VerifyPasswordResetText": "Enviamos um e-mail para {0}. Para redefinir sua senha, digite o código de 8 dígitos do e-mail abaixo.",
+		"kAccountModal_PasswordResetSuccess": "Sua senha foi alterada com sucesso. Agora você pode fazer login com sua nova senha.",
+
+		"kNotLoggedIn": "Não logado"
+	}
+}

@@ -1,0 +1,97 @@
+{
+	"languageName": "Español (España)",
+	"translatedLanguageName": "Spanish (Spain)",
+	"flag": "🇪🇸",
+	"author": "DXD Tech, IPTVman",
+
+	"stringKeys": {
+		"kGeneric_CollabVM": "CollabVM",
+		"kGeneric_Yes": "Si",
+		"kGeneric_No": "No",
+		"kGeneric_Ok": "OK",
+		"kGeneric_Cancel": "Cancelar",
+		"kGeneric_Send": "Enviar",
+		"kGeneric_Understood": "Entendido",
+		"kGeneric_Username": "Nombre de usuario",
+		"kGeneric_Password": "Contraseña",
+		"kGeneric_Login": "Iniciar sesión",
+		"kGeneric_Register": "Registrar",
+		"kGeneric_EMail": "Correo",
+		"kGeneric_DateOfBirth": "Fecha de nacimiento",
+		"kGeneric_VerificationCode": "Código de verificación",
+		"kGeneric_Verify": "Verificar",
+		"kGeneric_Update": "Actualizar",
+		"kGeneric_Logout": "Cerrar sesión",
+
+		"kWelcomeModal_Header": "Bienvenido a CollabVM",
+
+		"kSiteButtons_Home": "Inicio",
+		"kSiteButtons_FAQ": "FAQ",
+		"kSiteButtons_Rules": "Reglas",
+		"kSiteButtons_DarkMode": "Modo oscuro",
+		"kSiteButtons_LightMode": "Modo claro",
+		"kSiteButtons_Languages": "Idiomas",
+
+		"kVM_UsersOnlineText": "Usuarios en línea:",
+
+		"kVM_TurnTimeTimer": "El turno expira en {0} segundos.",
+		"kVM_WaitingTurnTimer": "Esperando al turno en {0} segundos.",
+		"kVM_VoteCooldownTimer": "Por favor espera {0} segundos antes de empezar otro voto.",
+
+		"kVM_VoteForResetTitle": "¿Quieres reiniciar la máquina virtual?",
+		"kVM_VoteTimer": "El voto acaba en {0} segundos",
+
+		"kVMButtons_TakeTurn": "Tomar turno",
+		"kVMButtons_EndTurn": "Terminar turno",
+		"kVMButtons_ChangeUsername": "Cambiar nombre de usuario",
+		"kVMButtons_Keyboard": "Teclado",
+		"KVMButtons_CtrlAltDel": "Ctrl+Alt+Del",
+
+		"kVMButtons_VoteForReset": "Votar por reiniciar",
+		"kVMButtons_Screenshot": "Captura de pantalla",
+
+		"kQEMUMonitor": "Monitor QEMU",
+		"kAdminVMButtons_PassVote": "Aprobar voto",
+		"kAdminVMButtons_CancelVote": "Cancelar voto",
+
+		"kAdminVMButtons_Restore": "Restaurar",
+		"kAdminVMButtons_Reboot": "Reiniciar",
+		"kAdminVMButtons_ClearTurnQueue": "Borrar la cola de turno",
+		"kAdminVMButtons_BypassTurn": "Pasar por alto el turno",
+		"kAdminVMButtons_IndefiniteTurn": "Turno indefinido",
+
+		"kAdminVMButtons_Ban": "Prohibir",
+		"kAdminVMButtons_Kick": "Expulsar",
+		"kAdminVMButtons_TempMute": "Silencio temporal",
+		"kAdminVMButtons_IndefMute": "Silencio indefinido",
+		"kAdminVMButtons_Unmute": "Eliminar silencio",
+		"kAdminVMButtons_GetIP": "Obtener IP",
+
+		"kVMPrompts_AdminChangeUsernamePrompt": "Ingrese nuevo nombre de usuario para {0}:",
+		"kVMPrompts_AdminRestoreVMPrompt": "¿Estás seguro de que quieres restaurar la Máquina Virtual?",
+		"kVMPrompts_EnterNewUsernamePrompt": "Ingrese un nuevo nombre de usuario o deje el campo en blanco para que se le asigne un nombre de usuario invitado",
+
+		"kError_UnexpectedDisconnection": "Has sido desconectado del servidor.",
+		"kError_UsernameTaken": "Ese nombre de usuario ya se encuentra en uso",
+		"kError_UsernameInvalid": "Los nombres de usuario solo pueden contener números, letras, espacios, guiones, subrayos y puntos, y debe ser entre 3 a 20 caracteres.",
+		"kError_UsernameBlacklisted": "Ese nombre de usuario ha sido prohibido.",
+		"kError_IncorrectPassword": "Contraseña incorrecta.",
+
+		"kAccountModal_Verify": "Verificar correo",
+		"kAccountModal_AccountSettings": "Configuraciones de la cuenta",
+		"kAccountModal_ResetPassword": "Restablecer la contraseña",
+
+		"kAccountModal_NewPassword": "Nueva contraseña",
+		"kAccountModal_ConfirmNewPassword": "Confirmar nueva contraseña",
+		"kAccountModal_CurrentPassword": "Contraseña actual",
+		"kAccountModal_ConfirmPassword": "Confirmar Contraseña",
+
+		"kMissingCaptcha": "Por favor, complete el captcha.",
+		"kPasswordsMustMatch": "Las contraseñas deben coincidir.",
+		"kAccountModal_VerifyText": "Enviamos un correo electrónico a {0}. Para verificar su cuenta, ingrese el código de 8 dígitos del correo electrónico a continuación.",
+		"kAccountModal_VerifyPasswordResetText": "Enviamos un correo electrónico a {0}. Para restablecer su contraseña, ingrese el código de 8 dígitos del correo electrónico a continuación.",
+		"kAccountModal_PasswordResetSuccess": "Tu contraseña ha sido cambiada exitosamente. Ahora puede iniciar sesión con su nueva contraseña.",
+
+		"kNotLoggedIn": "Sin iniciar sesión"
+	}
+}
